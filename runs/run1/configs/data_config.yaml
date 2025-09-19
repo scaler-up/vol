@@ -1,0 +1,11 @@
+batch_size: 16
+end_fields_dir: end_fields
+end_voltages_file: end_voltages.csv
+img_size: 256
+nc: 256
+start_fields_dir: start_fields
+start_voltages_file: start_voltages.csv
+train: ./datasets/voltage/train
+val: ./datasets/voltage/val
+voltage_dim: 256
+workers: 8

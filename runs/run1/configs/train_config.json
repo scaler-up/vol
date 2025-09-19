@@ -1,0 +1,8 @@
+{
+    "epochs": 5,
+    "batch_size": 16,
+    "img_size": 256,
+    "workers": 8,
+    "device": "",
+    "data_config": "data/voltage_correction.yaml"
+}

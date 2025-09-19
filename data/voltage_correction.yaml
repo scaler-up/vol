@@ -1,0 +1,18 @@
+# Voltage Correction Dataset configuration
+train: ./datasets/voltage/train  # 训练集路径
+val: ./datasets/voltage/val      # 验证集路径
+
+# 数据目录结构
+start_voltages_file: start_voltages.csv
+end_voltages_file: end_voltages.csv
+start_fields_dir: start_fields
+end_fields_dir: end_fields
+
+# 输出维度
+nc: 256
+
+# 数据参数
+img_size: 256
+voltage_dim: 256
+batch_size: 16
+workers: 8
